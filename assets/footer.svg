@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="264" viewBox="0 0 900 264">
+  <title>Let's build something together.</title>
+  <rect x="6" y="6" width="888" height="252" rx="32" fill="#121212"/>
+  <circle cx="765" cy="130" r="87" fill="#4100f5"/>
+  <circle cx="704" cy="174" r="55" fill="#f573a0"/>
+  <path d="M817 34q7 52 59 59-52 7-59 59-7-52-59-59 52-7 59-59" fill="#ff6b3d"/>
+  <path d="M680 198l48-48m-46 0h46v46" fill="none" stroke="#121212" stroke-width="10"/>
+  <text x="44" y="50" fill="#cdf564" font-family="monospace" font-size="15" letter-spacing="2">LET'S TALK</text>
+  <g font-family="Arial,sans-serif" fill="#f4f1ea">
+    <g font-size="56" font-weight="900" letter-spacing="-2">
+      <text x="42" y="116">Let's build something</text>
+      <text x="42" y="171" fill="#cdf564">together.</text>
+    </g>
+    <text x="44" y="220" font-size="18">I'm open to new ideas, collaborations and open source projects.</text>
+  </g>
+</svg>

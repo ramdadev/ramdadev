@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214">
+  <title>What I'm doing now</title>
+  <style>
+    svg {color:#121212; background:transparent}
+    rect {fill:#f5f4f0;stroke:#e6e3dc} path {stroke:#ddd9d2}
+    text {font:18px Arial,sans-serif;fill:currentColor}
+    .labels text {font:bold 15px monospace;letter-spacing:1px;fill:#4100f5}
+    @media (prefers-color-scheme:dark) {
+      svg {color:#f4f1ea} rect {fill:#161616;stroke:#2a2a2a} path {stroke:#333}
+      .labels text {fill:#cdf564}
+    }
+  </style>
+  <rect x="6" y="6" width="888" height="202" rx="26"/>
+  <text x="36" y="51" style="font-size:28px;font-weight:bold;letter-spacing:-1px">Now</text>
+  <path d="M36 108h828M36 152h828"/>
+  <g class="labels">
+    <text x="36" y="92">FOCUS</text><text x="36" y="136">LEARNING</text><text x="36" y="180">ASK ME ABOUT</text>
+  </g>
+  <text x="204" y="92">Building scalable systems with clean architecture</text>
+  <text x="204" y="136">Cloud-native patterns and modern DevOps</text>
+  <text x="204" y="180">Laravel, React, REST API design and database modeling</text>
+</svg>

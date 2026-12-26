@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="82" viewBox="0 0 300 82">
+  <rect x="6" y="6" width="288" height="70" rx="20" fill="#4100f5"/>
+  <text x="30" y="49" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#f4f1ea">ramda.dev</text>
+  <path d="M246 51l20-20m-20 0h20v20" fill="none" stroke="#f4f1ea" stroke-width="3"/>
+</svg>

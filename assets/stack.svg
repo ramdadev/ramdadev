@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="435" viewBox="0 0 900 435">
+  <title>Tech stack</title>
+  <style>
+    svg {color:#121212} rect {fill:#f5f4f0;stroke:#e6e3dc} path {stroke:#ddd9d2}
+    text {font:18px Arial,sans-serif;fill:currentColor}
+    .labels text {font:bold 15px monospace;letter-spacing:1px;fill:#4100f5}
+    @media (prefers-color-scheme:dark) {
+      svg {color:#f4f1ea} rect {fill:#161616;stroke:#2a2a2a} path {stroke:#333}
+      .labels text {fill:#cdf564}
+    }
+  </style>
+  <rect x="6" y="6" width="888" height="423" rx="26"/>
+  <text x="36" y="51" style="font-size:28px;font-weight:bold;letter-spacing:-1px">Tech stack</text>
+  <path d="M36 108h828M36 152h828M36 196h828M36 240h828M36 284h828M36 328h828M36 372h828"/>
+  <g class="labels">
+    <text x="36" y="92">LANGUAGES</text>
+    <text x="36" y="136">BACKEND</text>
+    <text x="36" y="180">FRONTEND</text>
+    <text x="36" y="224">DATA</text>
+    <text x="36" y="268">INFRASTRUCTURE</text>
+    <text x="36" y="312">CLOUD</text>
+    <text x="36" y="356">WORKFLOW</text>
+    <text x="36" y="400">TOOLING</text>
+  </g>
+  <text x="204" y="92">PHP · JavaScript · TypeScript · HTML5 · CSS3</text>
+  <text x="204" y="136">Laravel · Node.js · Express.js</text>
+  <text x="204" y="180">React · Next.js · Vue.js · Nuxt.js · Redux · Tailwind CSS · Bootstrap</text>
+  <text x="204" y="224">MySQL · PostgreSQL · MongoDB · Redis · Firebase</text>
+  <text x="204" y="268">Docker · Kubernetes · Nginx · Apache · Linux</text>
+  <text x="204" y="312">AWS · DigitalOcean · Vercel</text>
+  <text x="204" y="356">Git · GitHub · GitLab · Bitbucket · Figma · VS Code</text>
+  <text x="204" y="400">Postman · Insomnia · Swagger · Vite · Webpack · Babel</text>
+</svg>

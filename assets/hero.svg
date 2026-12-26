@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+  <title>Ferdy Rahmat Ramdani — Full Stack Developer in Bandung, Indonesia</title>
+  <defs>
+    <clipPath id="card"><rect x="6" y="6" width="888" height="408" rx="36"/></clipPath>
+    <radialGradient id="glow"><stop stop-color="#4100f5"/><stop offset="1" stop-color="#4100f5" stop-opacity="0"/></radialGradient>
+    <style>
+      text {font-family: Arial, sans-serif; fill:#f4f1ea}
+      .label {font: bold 14px monospace; letter-spacing:1px; fill:#cdf564}
+      .name {font-size:76px; font-weight:900; letter-spacing:-4px}
+      @media (prefers-reduced-motion: no-preference) {
+        #tag {animation: drift 5s ease-in-out infinite}
+        @keyframes drift {50% {transform:translateY(-9px)}}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="900" height="420" fill="#121212"/>
+    <circle cx="768" cy="104" r="282" fill="url(#glow)"/>
+    <g fill="none" stroke="#f4f1ea" stroke-opacity=".23">
+      <circle cx="733" cy="192" r="134"/><circle cx="733" cy="192" r="151"/><circle cx="733" cy="192" r="168"/>
+    </g>
+    <circle cx="733" cy="192" r="115" fill="#cdf564"/>
+    <path d="M690 158l-36 34 36 34m84-68 36 34-36 34m-27-86-30 104" fill="none" stroke="#121212" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M728 420a172 172 0 0 1 172-172v172Z" fill="#f573a0"/>
+    <path d="M825 279q5 31 36 36-31 5-36 36-5-31-36-36 31-5 36-36" fill="#121212"/>
+    <g id="tag"><g transform="translate(601 292) rotate(-14)">
+      <rect x="-50" y="-50" width="100" height="100" rx="24" fill="#4100f5"/>
+      <path d="M-22 20l44-44m-43 0h43v43" fill="none" stroke="#f4f1ea" stroke-width="10"/>
+    </g></g>
+    <text x="46" y="56" class="label">GITHUB.COM/RAMDADEV</text>
+    <text x="42" y="141" class="name">Ferdy Rahmat</text>
+    <text x="42" y="211" class="name" style="fill:#cdf564">Ramdani</text>
+    <text x="46" y="256" font-size="26" font-weight="bold">Full Stack Developer</text>
+    <text x="46" y="288" font-size="18" style="fill:#c9c6bf">Bandung, Indonesia</text>
+    <rect x="46" y="310" width="130" height="34" rx="17" fill="#292929"/>
+    <rect x="185" y="310" width="217" height="34" rx="17" fill="#292929"/>
+    <text x="111" y="333" text-anchor="middle" font-size="16">ramda.dev</text>
+    <text x="294" y="333" text-anchor="middle" font-size="16">ramdadev@gmail.com</text>
+    <circle cx="52" cy="377" r="6" fill="#cdf564"/>
+    <text x="70" y="382" class="label">OPEN TO COLLABORATION</text>
+  </g>
+</svg>
