@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="404" viewBox="0 0 900 404" role="img" aria-labelledby="title">
+  <title id="title">Work experience — Ferdy Rahmat Ramdani</title>
+  <style>
+    rect {fill:#f5f4f0;stroke:#e6e3dc}
+    path {stroke:#d5d1ca;stroke-width:2;fill:none}
+    text {font:18px Arial,sans-serif;fill:#55534e}
+    .role {font-size:23px;font-weight:bold;fill:#121212;letter-spacing:-.5px}
+    .label {font:bold 15px monospace;letter-spacing:1px}
+    .accent {fill:#4100f5}
+    .arrow {stroke:#4100f5;stroke-width:3}
+    @media (prefers-color-scheme:dark) {
+      rect {fill:#161616;stroke:#2a2a2a}
+      path {stroke:#393939}
+      text {fill:#c9c6bf}
+      .role {fill:#f4f1ea}
+      .accent {fill:#cdf564}
+      .arrow {stroke:#cdf564}
+    }
+  </style>
+  <rect x="6" y="6" width="888" height="392" rx="26"/>
+  <text x="36" y="51" class="role" style="font-size:28px;letter-spacing:-1px">Experience</text>
+  <path class="arrow" d="M838 52l20-20m-20 0h20v20"/>
+  <path d="M46 94V316"/>
+  <circle cx="46" cy="94" r="15" class="accent" opacity=".18"/>
+  <circle cx="46" cy="94" r="8" class="accent"/>
+  <text x="78" y="102" class="role">Software Engineer</text>
+  <text x="864" y="100" text-anchor="end" class="label accent">FEB 2025 — PRESENT</text>
+  <text x="78" y="132">NCR Group · NCR Sport, Starting Lane, Hoops Point &amp; Rechampx</text>
+  <text x="78" y="162">Built and maintained the group’s e-commerce website with Laravel and Tailwind CSS.</text>
+  <circle cx="46" cy="218" r="8" fill="#f573a0"/>
+  <text x="78" y="226" class="role">Mobile App Developer</text>
+  <text x="864" y="224" text-anchor="end" class="label">JUL 2022 — JAN 2025</text>
+  <text x="78" y="256">PT. GMJ Global Energy</text>
+  <circle cx="46" cy="316" r="8" fill="#ff6b3d"/>
+  <text x="78" y="324" class="role">Frontend Developer Intern</text>
+  <text x="864" y="322" text-anchor="end" class="label">MAR 2021 — AUG 2021</text>
+  <text x="78" y="354">PT. KB Finansia Multi Finance (Kredit Plus)</text>
+</svg>

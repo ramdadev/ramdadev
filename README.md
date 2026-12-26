@@ -2,16 +2,14 @@
   <a href="https://ramda.dev"><img src="assets/hero.svg" width="100%" alt="Ferdy Rahmat Ramdani — Full Stack Developer based in Bandung, Indonesia. Open to collaboration."></a>
 </div>
 
-<p align="center">
-  <a href="https://github.com/ramdadev"><img src="https://komarev.com/ghpvc/?username=ramdadev&label=PROFILE%20VIEWS&color=CDF564&labelColor=121212&style=flat-square" alt="Profile views"></a>
-</p>
 
 <div align="center">
   <a href="https://github.com/ramdadev"><img src="assets/cards/stats.svg" width="50%" alt="GitHub contributions, public repositories, stars and followers"></a><a href="https://github.com/ramdadev"><img src="assets/cards/activity.svg" width="50%" alt="Longest contribution streak and active days by weekday over the last 365 days"></a>
   <a href="https://github.com/ramdadev?tab=repositories"><img src="assets/cards/languages.svg" width="100%" alt="Primary languages by number of public non-fork repositories with a detected language"></a>
   <img src="assets/cards/monthly.svg" width="50%" alt="Monthly contributions over the last 365 days"><img src="assets/cards/history.svg" width="50%" alt="GitHub contributions by year since 2024">
   <a href="https://ramda.dev"><img src="assets/now.svg" width="100%" alt="I'm building scalable systems with clean architecture and learning cloud-native patterns and modern DevOps. Ask me about Laravel, React, REST API design and database modeling. Interests: ERP systems, dashboard analytics, API development and IoT."></a>
-  </div>
+  <a href="https://ramda.dev"><img src="assets/experience.svg" width="100%" alt="Experience: Software Engineer at NCR Group (Feb 2025–present), Mobile App Developer at PT. GMJ Global Energy (Jul 2022–Jan 2025), and Frontend Developer Intern at PT. KB Finansia Multi Finance (Kredit Plus, Mar–Aug 2021)."></a>
+</div>
 
   ### Featured projects
 
