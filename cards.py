@@ -134,6 +134,28 @@ def history(years, recent):
     card('history', 'Yearly GitHub contributions', 450, 388, PINK, items)
 
 
+def daily_activity(recent):
+    dates = [TODAY - timedelta(days=i) for i in range(30, -1, -1)]
+    counts = [recent[day] for day in dates]
+    peak = max(counts)
+    ceiling = max(2, 2 * ((peak + 1) // 2))
+    items = [text(38, 50, 'MORE GITHUB STATS · LAST 31 DAYS', 15, LIME, mono=True),
+             text(36, 105, f'{sum(counts):,} contributions', 42, PAPER),
+             text(862, 98, f'{sum(n > 0 for n in counts)} active days', 19, PAPER, 'end')]
+    for y, value in [(147, ceiling), (211, ceiling // 2), (275, 0)]:
+        items.extend([rect(78, y, 780, 1, '#393939'), text(63, y+5, value, 14, '#C9C6BF', 'end')])
+    points = [(78 + 26*i, 275 - round(128*n/ceiling)) for i, n in enumerate(counts)]
+    line = ' '.join(f'{x},{y}' for x, y in points)
+    items.extend([f'<polygon points="78,275 {line} 858,275" fill="{LIME}" opacity=".12"/>',
+                  f'<polyline points="{line}" fill="none" stroke="{LIME}" stroke-width="3" stroke-linejoin="round"/>'])
+    for i, (x, y) in enumerate(points):
+        color = PINK if peak and counts[i] == peak else LIME
+        items.append(f'<circle cx="{x}" cy="{y}" r="4" fill="{color}"/>')
+        if i % 5 == 0:
+            items.append(text(x, 308, dates[i].strftime('%d %b'), 14, '#C9C6BF', 'middle'))
+    card('daily', 'Daily GitHub contributions over the last 31 days', 900, 344, INK, items)
+
+
 def projects():
     selected = [
         ('she-app', 'SHE App', 'Smart Home Environment', 'built with Flutter.', 'Dart'),
@@ -171,6 +193,7 @@ def main():
     overview(profile, repos, years, recent)
     languages(repos)
     history(years, recent)
+    daily_activity(recent)
     projects()
 
 

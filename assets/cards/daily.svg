@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="344" viewBox="0 0 900 344">
+<title>Daily GitHub contributions over the last 31 days</title>
+<rect x="6" y="6" width="888" height="332" rx="28" fill="#121212"/>
+<text x="38" y="50" font-family="monospace" font-weight="bold" font-size="15" letter-spacing="1" fill="#CDF564" text-anchor="start">MORE GITHUB STATS · LAST 31 DAYS</text>
+<text x="36" y="105" font-family="Arial,sans-serif" font-weight="bold" font-size="42" letter-spacing="-1.89" fill="#F4F1EA" text-anchor="start">1,072 contributions</text>
+<text x="862" y="98" font-family="Arial,sans-serif" font-weight="bold" font-size="19" letter-spacing="0" fill="#F4F1EA" text-anchor="end">31 active days</text>
+<rect x="78" y="147" width="780" height="1" rx="5" fill="#393939"/>
+<text x="63" y="152" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#C9C6BF" text-anchor="end">86</text>
+<rect x="78" y="211" width="780" height="1" rx="5" fill="#393939"/>
+<text x="63" y="216" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#C9C6BF" text-anchor="end">43</text>
+<rect x="78" y="275" width="780" height="1" rx="5" fill="#393939"/>
+<text x="63" y="280" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#C9C6BF" text-anchor="end">0</text>
+<polygon points="78,275 78,260 104,259 130,262 156,217 182,247 208,193 234,254 260,147 286,214 312,266 338,269 364,215 390,168 416,205 442,253 468,253 494,190 520,211 546,195 572,239 598,178 624,177 650,184 676,274 702,272 728,180 754,218 780,207 806,218 832,235 858,271 858,275" fill="#CDF564" opacity=".12"/>
+<polyline points="78,260 104,259 130,262 156,217 182,247 208,193 234,254 260,147 286,214 312,266 338,269 364,215 390,168 416,205 442,253 468,253 494,190 520,211 546,195 572,239 598,178 624,177 650,184 676,274 702,272 728,180 754,218 780,207 806,218 832,235 858,271" fill="none" stroke="#CDF564" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="78" cy="260" r="4" fill="#CDF564"/>
+<text x="78" y="308" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#C9C6BF" text-anchor="middle">26 Nov</text>
+<circle cx="104" cy="259" r="4" fill="#CDF564"/>
+<circle cx="130" cy="262" r="4" fill="#CDF564"/>
+<circle cx="156" cy="217" r="4" fill="#CDF564"/>
+<circle cx="182" cy="247" r="4" fill="#CDF564"/>
+<circle cx="208" cy="193" r="4" fill="#CDF564"/>
+<text x="208" y="308" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#C9C6BF" text-anchor="middle">01 Dec</text>
+<circle cx="234" cy="254" r="4" fill="#CDF564"/>
+<circle cx="260" cy="147" r="4" fill="#F573A0"/>
+<circle cx="286" cy="214" r="4" fill="#CDF564"/>
+<circle cx="312" cy="266" r="4" fill="#CDF564"/>
+<circle cx="338" cy="269" r="4" fill="#CDF564"/>
+<text x="338" y="308" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#C9C6BF" text-anchor="middle">06 Dec</text>
+<circle cx="364" cy="215" r="4" fill="#CDF564"/>
+<circle cx="390" cy="168" r="4" fill="#CDF564"/>
+<circle cx="416" cy="205" r="4" fill="#CDF564"/>
+<circle cx="442" cy="253" r="4" fill="#CDF564"/>
+<circle cx="468" cy="253" r="4" fill="#CDF564"/>
+<text x="468" y="308" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#C9C6BF" text-anchor="middle">11 Dec</text>
+<circle cx="494" cy="190" r="4" fill="#CDF564"/>
+<circle cx="520" cy="211" r="4" fill="#CDF564"/>
+<circle cx="546" cy="195" r="4" fill="#CDF564"/>
+<circle cx="572" cy="239" r="4" fill="#CDF564"/>
+<circle cx="598" cy="178" r="4" fill="#CDF564"/>
+<text x="598" y="308" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#C9C6BF" text-anchor="middle">16 Dec</text>
+<circle cx="624" cy="177" r="4" fill="#CDF564"/>
+<circle cx="650" cy="184" r="4" fill="#CDF564"/>
+<circle cx="676" cy="274" r="4" fill="#CDF564"/>
+<circle cx="702" cy="272" r="4" fill="#CDF564"/>
+<circle cx="728" cy="180" r="4" fill="#CDF564"/>
+<text x="728" y="308" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#C9C6BF" text-anchor="middle">21 Dec</text>
+<circle cx="754" cy="218" r="4" fill="#CDF564"/>
+<circle cx="780" cy="207" r="4" fill="#CDF564"/>
+<circle cx="806" cy="218" r="4" fill="#CDF564"/>
+<circle cx="832" cy="235" r="4" fill="#CDF564"/>
+<circle cx="858" cy="271" r="4" fill="#CDF564"/>
+<text x="858" y="308" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#C9C6BF" text-anchor="middle">26 Dec</text>
+</svg>

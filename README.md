@@ -18,12 +18,9 @@
   <img src="assets/stack.svg" width="100%" alt="Tech stack: PHP, JavaScript, TypeScript, HTML5, CSS3, Laravel, Node.js, Express.js, React, Next.js, Vue.js, Nuxt.js, Redux, Tailwind CSS, Bootstrap, MySQL, PostgreSQL, MongoDB, Redis, Firebase, Docker, Kubernetes, Nginx, Apache, Linux, AWS, DigitalOcean, Vercel, Git, GitHub, GitLab, Bitbucket, Figma, VS Code, Postman, Insomnia, Swagger, Vite, Webpack and Babel">
 </div>
 
-<details>
-<summary><b>More GitHub stats</b></summary>
-<br>
-
-<img src="https://grag.rodriaum.com/graph?username=ramdadev&bg_color=121212&color=F4F1EA&line=CDF564&point=CDF564&area=true&hide_border=true" alt="GitHub contribution activity over the last month" width="100%">
-</details>
+<div align="center">
+  <a href="https://github.com/ramdadev"><img src="assets/cards/daily.svg" width="100%" alt="More GitHub stats — daily contributions and active days over the last 31 days"></a>
+</div>
 
 <div align="center">
   <a href="mailto:ramdadev@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something together. I'm open to new ideas, collaborations and open source projects."></a>
