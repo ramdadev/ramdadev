@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="388" viewBox="0 0 450 388">
+<title>Yearly GitHub contributions</title>
+<rect x="6" y="6" width="438" height="376" rx="28" fill="#F573A0"/>
+<text x="36" y="51" font-family="monospace" font-weight="bold" font-size="14" letter-spacing="1" fill="#121212" text-anchor="start">CONTRIBUTIONS PER YEAR</text>
+<text x="32" y="126" font-family="Arial,sans-serif" font-weight="bold" font-size="64" letter-spacing="-2.88" fill="#4100F5" text-anchor="start">2026</text>
+<text x="36" y="164" font-family="Arial,sans-serif" font-weight="bold" font-size="19" letter-spacing="0" fill="#121212" text-anchor="start">Best year · 3,731 contributions</text>
+<rect x="36" y="318" width="116" height="3" rx="10" fill="#121212"/>
+<text x="94" y="306" font-family="Arial,sans-serif" font-weight="bold" font-size="16" letter-spacing="0" fill="#121212" text-anchor="middle">1</text>
+<text x="94" y="350" font-family="Arial,sans-serif" font-weight="bold" font-size="16" letter-spacing="0" fill="#121212" text-anchor="middle">2024</text>
+<rect x="162" y="292" width="116" height="29" rx="10" fill="#121212"/>
+<text x="220" y="280" font-family="Arial,sans-serif" font-weight="bold" font-size="16" letter-spacing="0" fill="#121212" text-anchor="middle">1,040</text>
+<text x="220" y="350" font-family="Arial,sans-serif" font-weight="bold" font-size="16" letter-spacing="0" fill="#121212" text-anchor="middle">2025</text>
+<rect x="288" y="216" width="116" height="105" rx="10" fill="#4100F5"/>
+<text x="346" y="204" font-family="Arial,sans-serif" font-weight="bold" font-size="16" letter-spacing="0" fill="#121212" text-anchor="middle">3,731</text>
+<text x="346" y="350" font-family="Arial,sans-serif" font-weight="bold" font-size="16" letter-spacing="0" fill="#121212" text-anchor="middle">2026</text>
+</svg>

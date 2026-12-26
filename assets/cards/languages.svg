@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="282" viewBox="0 0 900 282">
+<title>Primary languages by repository count</title>
+<rect x="6" y="6" width="888" height="270" rx="28" fill="#5825DF"/>
+<text x="38" y="49" font-family="monospace" font-weight="bold" font-size="14" letter-spacing="1" fill="#F4F1EA" text-anchor="start">PRIMARY LANGUAGES · PUBLIC NON-FORK REPOS WITH A LANGUAGE</text>
+<text x="34" y="121" font-family="Arial,sans-serif" font-weight="bold" font-size="43" letter-spacing="-1.9349999999999998" fill="#CDF564" text-anchor="start">Python · Go · TypeScript</text>
+<text x="862" y="121" font-family="Arial,sans-serif" font-weight="bold" font-size="36" letter-spacing="-1.6199999999999999" fill="#CDF564" text-anchor="end">20% each</text>
+<rect x="38" y="148" width="161" height="24" rx="8" fill="#CDF564"/>
+<rect x="38" y="198" width="14" height="14" rx="5" fill="#CDF564"/>
+<text x="62" y="211" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#F4F1EA" text-anchor="start">Python</text>
+<text x="289" y="211" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#CDF564" text-anchor="end">20%</text>
+<rect x="203" y="148" width="161" height="24" rx="8" fill="#F573A0"/>
+<rect x="320" y="198" width="14" height="14" rx="5" fill="#F573A0"/>
+<text x="344" y="211" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#F4F1EA" text-anchor="start">Go</text>
+<text x="571" y="211" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#F573A0" text-anchor="end">20%</text>
+<rect x="368" y="148" width="161" height="24" rx="8" fill="#FF6B3D"/>
+<rect x="602" y="198" width="14" height="14" rx="5" fill="#FF6B3D"/>
+<text x="626" y="211" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#F4F1EA" text-anchor="start">TypeScript</text>
+<text x="853" y="211" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#FF6B3D" text-anchor="end">20%</text>
+<rect x="533" y="148" width="78" height="24" rx="8" fill="#2DD4BF"/>
+<rect x="38" y="232" width="14" height="14" rx="5" fill="#2DD4BF"/>
+<text x="62" y="245" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#F4F1EA" text-anchor="start">C++</text>
+<text x="289" y="245" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#2DD4BF" text-anchor="end">10%</text>
+<rect x="615" y="148" width="78" height="24" rx="8" fill="#F4F1EA"/>
+<rect x="320" y="232" width="14" height="14" rx="5" fill="#F4F1EA"/>
+<text x="344" y="245" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#F4F1EA" text-anchor="start">PHP</text>
+<text x="571" y="245" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#F4F1EA" text-anchor="end">10%</text>
+<rect x="697" y="148" width="161" height="24" rx="8" fill="#C9B8FF"/>
+<rect x="602" y="232" width="14" height="14" rx="5" fill="#C9B8FF"/>
+<text x="626" y="245" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#F4F1EA" text-anchor="start">Other</text>
+<text x="853" y="245" font-family="Arial,sans-serif" font-weight="bold" font-size="17" letter-spacing="0" fill="#C9B8FF" text-anchor="end">20%</text>
+</svg>

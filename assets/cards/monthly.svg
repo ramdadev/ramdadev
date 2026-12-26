@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="388" viewBox="0 0 450 388">
+<title>Monthly contributions over the last 365 days</title>
+<rect x="6" y="6" width="438" height="376" rx="28" fill="#FF6B3D"/>
+<text x="36" y="51" font-family="monospace" font-weight="bold" font-size="14" letter-spacing="1" fill="#121212" text-anchor="start">BUSIEST MONTH · LAST 365 DAYS</text>
+<text x="32" y="126" font-family="Arial,sans-serif" font-weight="bold" font-size="58" letter-spacing="-2.61" fill="#121212" text-anchor="start">Dec 2026</text>
+<text x="36" y="164" font-family="Arial,sans-serif" font-weight="bold" font-size="19" letter-spacing="0" fill="#121212" text-anchor="start">982 contributions · 26 active days</text>
+<rect x="36" y="316" width="22" height="5" rx="5" fill="#121212"/>
+<rect x="66" y="310" width="22" height="11" rx="5" fill="#121212"/>
+<rect x="96" y="311" width="22" height="10" rx="5" fill="#121212"/>
+<rect x="126" y="301" width="22" height="20" rx="5" fill="#121212"/>
+<rect x="156" y="282" width="22" height="39" rx="5" fill="#121212"/>
+<rect x="186" y="295" width="22" height="26" rx="5" fill="#121212"/>
+<rect x="216" y="307" width="22" height="14" rx="5" fill="#121212"/>
+<rect x="246" y="295" width="22" height="26" rx="5" fill="#121212"/>
+<rect x="276" y="278" width="22" height="43" rx="5" fill="#121212"/>
+<rect x="306" y="271" width="22" height="50" rx="5" fill="#121212"/>
+<rect x="336" y="290" width="22" height="31" rx="5" fill="#121212"/>
+<rect x="366" y="253" width="22" height="68" rx="5" fill="#121212"/>
+<rect x="396" y="200" width="22" height="121" rx="5" fill="#F4F1EA"/>
+<text x="36" y="350" font-family="Arial,sans-serif" font-weight="bold" font-size="15" letter-spacing="0" fill="#121212" text-anchor="start">Dec 2025</text>
+<text x="414" y="350" font-family="Arial,sans-serif" font-weight="bold" font-size="15" letter-spacing="0" fill="#121212" text-anchor="end">Dec 2026</text>
+</svg>

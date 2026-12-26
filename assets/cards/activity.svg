@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="480" viewBox="0 0 450 480">
+<title>Longest streak: 125 days. Active days by weekday.</title>
+<rect x="6" y="6" width="438" height="468" rx="28" fill="#CDF564"/>
+<text x="36" y="52" font-family="monospace" font-weight="bold" font-size="14" letter-spacing="1" fill="#121212" text-anchor="start">LONGEST STREAK · LAST 365 DAYS</text>
+<text x="30" y="151" font-family="Arial,sans-serif" font-weight="bold" font-size="90" letter-spacing="-4.05" fill="#121212" text-anchor="start">125</text>
+<text x="36" y="194" font-family="Arial,sans-serif" font-weight="bold" font-size="36" letter-spacing="-1.6199999999999999" fill="#121212" text-anchor="start">days in a row.</text>
+<text x="411" y="132" font-family="Arial,sans-serif" font-weight="bold" font-size="38" letter-spacing="-1.71" fill="#121212" text-anchor="end">90%</text>
+<text x="411" y="157" font-family="monospace" font-weight="bold" font-size="13" letter-spacing="1" fill="#121212" text-anchor="end">DAYS ACTIVE</text>
+<rect x="36" y="230" width="378" height="1" rx="5" fill="#98B84A"/>
+<text x="36" y="278" font-family="Arial,sans-serif" font-weight="bold" font-size="23" letter-spacing="0" fill="#121212" text-anchor="start">Active on 330 of 365 days</text>
+<rect x="37" y="315" width="43" height="97" rx="8" fill="#121212"/>
+<text x="58" y="305" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">51</text>
+<text x="58" y="440" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">Mon</text>
+<rect x="92" y="319" width="43" height="93" rx="8" fill="#121212"/>
+<text x="113" y="309" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">49</text>
+<text x="113" y="440" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">Tue</text>
+<rect x="147" y="315" width="43" height="97" rx="8" fill="#121212"/>
+<text x="168" y="305" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">51</text>
+<text x="168" y="440" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">Wed</text>
+<rect x="202" y="315" width="43" height="97" rx="8" fill="#121212"/>
+<text x="223" y="305" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">51</text>
+<text x="223" y="440" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">Thu</text>
+<rect x="257" y="315" width="43" height="97" rx="8" fill="#121212"/>
+<text x="278" y="305" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">51</text>
+<text x="278" y="440" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">Fri</text>
+<rect x="312" y="338" width="43" height="74" rx="8" fill="#121212"/>
+<text x="333" y="328" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">39</text>
+<text x="333" y="440" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">Sat</text>
+<rect x="367" y="340" width="43" height="72" rx="8" fill="#121212"/>
+<text x="388" y="330" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">38</text>
+<text x="388" y="440" font-family="Arial,sans-serif" font-weight="bold" font-size="14" letter-spacing="0" fill="#121212" text-anchor="middle">Sun</text>
+</svg>
