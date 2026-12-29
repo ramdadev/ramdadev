@@ -3,19 +3,19 @@
 <rect x="6" y="6" width="438" height="376" rx="28" fill="#FF6B3D"/>
 <text x="36" y="51" font-family="monospace" font-weight="bold" font-size="14" letter-spacing="1" fill="#121212" text-anchor="start">BUSIEST MONTH · LAST 365 DAYS</text>
 <text x="32" y="126" font-family="Arial,sans-serif" font-weight="bold" font-size="58" letter-spacing="-2.61" fill="#121212" text-anchor="start">Dec 2026</text>
-<text x="36" y="164" font-family="Arial,sans-serif" font-weight="bold" font-size="19" letter-spacing="0" fill="#121212" text-anchor="start">1,048 contributions · 27 active days</text>
-<rect x="36" y="317" width="22" height="4" rx="5" fill="#121212"/>
+<text x="36" y="164" font-family="Arial,sans-serif" font-weight="bold" font-size="19" letter-spacing="0" fill="#121212" text-anchor="start">1,076 contributions · 28 active days</text>
+<rect x="36" y="319" width="22" height="2" rx="5" fill="#121212"/>
 <rect x="66" y="311" width="22" height="10" rx="5" fill="#121212"/>
 <rect x="96" y="312" width="22" height="9" rx="5" fill="#121212"/>
 <rect x="126" y="302" width="22" height="19" rx="5" fill="#121212"/>
-<rect x="156" y="284" width="22" height="37" rx="5" fill="#121212"/>
+<rect x="156" y="285" width="22" height="36" rx="5" fill="#121212"/>
 <rect x="186" y="297" width="22" height="24" rx="5" fill="#121212"/>
 <rect x="216" y="308" width="22" height="13" rx="5" fill="#121212"/>
-<rect x="246" y="296" width="22" height="25" rx="5" fill="#121212"/>
-<rect x="276" y="280" width="22" height="41" rx="5" fill="#121212"/>
-<rect x="306" y="274" width="22" height="47" rx="5" fill="#121212"/>
-<rect x="336" y="292" width="22" height="29" rx="5" fill="#121212"/>
-<rect x="366" y="258" width="22" height="63" rx="5" fill="#121212"/>
+<rect x="246" y="297" width="22" height="24" rx="5" fill="#121212"/>
+<rect x="276" y="281" width="22" height="40" rx="5" fill="#121212"/>
+<rect x="306" y="275" width="22" height="46" rx="5" fill="#121212"/>
+<rect x="336" y="293" width="22" height="28" rx="5" fill="#121212"/>
+<rect x="366" y="259" width="22" height="62" rx="5" fill="#121212"/>
 <rect x="396" y="200" width="22" height="121" rx="5" fill="#F4F1EA"/>
 <text x="36" y="350" font-family="Arial,sans-serif" font-weight="bold" font-size="15" letter-spacing="0" fill="#121212" text-anchor="start">Dec 2025</text>
 <text x="414" y="350" font-family="Arial,sans-serif" font-weight="bold" font-size="15" letter-spacing="0" fill="#121212" text-anchor="end">Dec 2026</text>
