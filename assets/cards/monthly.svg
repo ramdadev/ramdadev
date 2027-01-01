@@ -3,7 +3,7 @@
 <rect x="6" y="6" width="438" height="376" rx="28" fill="#FF6B3D"/>
 <text x="36" y="51" font-family="monospace" font-weight="bold" font-size="14" letter-spacing="1" fill="#121212" text-anchor="start">BUSIEST MONTH · LAST 365 DAYS</text>
 <text x="32" y="126" font-family="Arial,sans-serif" font-weight="bold" font-size="58" letter-spacing="-2.61" fill="#121212" text-anchor="start">Dec 2026</text>
-<text x="36" y="164" font-family="Arial,sans-serif" font-weight="bold" font-size="19" letter-spacing="0" fill="#121212" text-anchor="start">1,170 contributions · 31 active days</text>
+<text x="36" y="164" font-family="Arial,sans-serif" font-weight="bold" font-size="19" letter-spacing="0" fill="#121212" text-anchor="start">1,173 contributions · 31 active days</text>
 <rect x="36" y="312" width="22" height="9" rx="5" fill="#121212"/>
 <rect x="66" y="313" width="22" height="8" rx="5" fill="#121212"/>
 <rect x="96" y="304" width="22" height="17" rx="5" fill="#121212"/>
@@ -16,6 +16,7 @@
 <rect x="306" y="295" width="22" height="26" rx="5" fill="#121212"/>
 <rect x="336" y="264" width="22" height="57" rx="5" fill="#121212"/>
 <rect x="366" y="200" width="22" height="121" rx="5" fill="#F4F1EA"/>
+<rect x="396" y="320" width="22" height="1" rx="5" fill="#121212"/>
 <text x="36" y="350" font-family="Arial,sans-serif" font-weight="bold" font-size="15" letter-spacing="0" fill="#121212" text-anchor="start">Jan 2026</text>
-<text x="414" y="350" font-family="Arial,sans-serif" font-weight="bold" font-size="15" letter-spacing="0" fill="#121212" text-anchor="end">Dec 2026</text>
+<text x="414" y="350" font-family="Arial,sans-serif" font-weight="bold" font-size="15" letter-spacing="0" fill="#121212" text-anchor="end">Jan 2027</text>
 </svg>
